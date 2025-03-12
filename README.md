@@ -5,7 +5,7 @@ Inspired by [ooo.eeeee.ooo](https://ooo.eeeee.ooo) and the song Miku by Anamanag
 
 ![mikuboot boot animation](mikuboot/source.gif)
 
-## Usage as a flake with nixosModule output
+## Usage as a flake with nixos module
 
 ```nix
 {
