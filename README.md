@@ -26,7 +26,7 @@ Inspired by [ooo.eeeee.ooo](https://ooo.eeeee.ooo) and the song Miku by Anamanag
 
         # configuration.nix
         {
-          plymouth = {
+          boot.plymouth = {
             enable = true;
 
             # add theme package and name
