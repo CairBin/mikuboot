@@ -3,6 +3,8 @@ A miku boot animation because she's living in my computer.
 
 Inspired by [ooo.eeeee.ooo](https://ooo.eeeee.ooo) and the song Miku by Anamanaguchi.
 
+The theme has a password prompt and works with encryption.
+
 ![mikuboot boot animation](mikuboot/source.gif)
 
 ## NixOS: Usage as a flake with nixos module
