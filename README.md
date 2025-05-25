@@ -5,7 +5,7 @@ Inspired by [ooo.eeeee.ooo](https://ooo.eeeee.ooo) and the song Miku by Anamanag
 
 ![mikuboot boot animation](mikuboot/source.gif)
 
-## Usage as a flake with nixos module
+## NixOS: Usage as a flake with nixos module
 
 ```nix
 {
@@ -39,3 +39,13 @@ Inspired by [ooo.eeeee.ooo](https://ooo.eeeee.ooo) and the song Miku by Anamanag
   }
 }
 ```
+
+## Arch Linux
+A friend of mine packaged the theme in the aur:
+
+https://aur.archlinux.org/packages/plymouth-theme-mikuboot-git
+
+read the arch wiki for instructions on how to configure plymouth
+
+## Generic Linux
+With plymouth installed, you can just copy the `mikuboot/` directory to to `/usr/share/plymouth/themes/` and switch the theme to `mikuboot`.
