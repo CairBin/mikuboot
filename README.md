@@ -51,3 +51,13 @@ read the arch wiki for instructions on how to configure plymouth
 
 ## Generic Linux
 With plymouth installed, you can just copy the `mikuboot/` directory to to `/usr/share/plymouth/themes/` and switch the theme to `mikuboot`.
+
+Mikuboot requires plymouth scripting.
+If switching to the theme throws this error:
+
+```
+/usr/lib64/plymouth/script.so does not exist
+```
+
+that probably means that your distribution does not ship the script plugin together with plymouth by default.
+This is the case with Fedora and the plugin needs to installed be separately (e.g. on Fedora, the package name is `plymouth-plugin-script`).
