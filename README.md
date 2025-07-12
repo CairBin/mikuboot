@@ -59,5 +59,5 @@ If switching to the theme throws this error:
 /usr/lib64/plymouth/script.so does not exist
 ```
 
-that probably means that your distribution does not ship the script plugin together with plymouth by default.
-This is the case with Fedora and the plugin needs to installed be separately (e.g. on Fedora, the package name is `plymouth-plugin-script`).
+On Fedora (and maybe other distributions) the script plugin is not shipped with plymouth
+directly and a package called `plymouth-plugin-script` needs to be installed.
