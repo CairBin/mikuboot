@@ -7,6 +7,8 @@ The theme has a password prompt and works with encryption.
 
 ![mikuboot boot animation](mikuboot/source.gif)
 
+Original repository is [gitlab.com/EvysGarden/mikuboot](https://gitlab.com/EvysGarden/mikuboot).
+
 ## NixOS: Usage as a flake with nixos module
 
 ```nix
@@ -50,7 +52,24 @@ https://aur.archlinux.org/packages/plymouth-theme-mikuboot-git
 read the arch wiki for instructions on how to configure plymouth
 
 ## Generic Linux
-With plymouth installed, you can just copy the `mikuboot/` directory to to `/usr/share/plymouth/themes/` and switch the theme to `mikuboot`.
+
+### Installation Script
+
+
+You just need to execute a few commands:
+```sh
+git clone https://github.com/cairbin/mikuboot.git && cd mikuboot
+```
+
+Then run `install.sh` with root.
+
+```sh
+sudo ./install.sh
+```
+
+### Manual
+
+With plymouth manually installed, you can copy the `mikuboot/` directory to to `/usr/share/plymouth/themes/` and switch the theme to `mikuboot`.
 
 Mikuboot requires plymouth scripting.
 If switching to the theme throws this error:
